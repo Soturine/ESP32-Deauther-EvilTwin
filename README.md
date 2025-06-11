@@ -5,7 +5,25 @@
 ![GitHub forks](https://img.shields.io/github/forks/tesa-klebeband/ESP32-Deauther?style=flat)
 ![logo](https://github.com/user-attachments/assets/4e2ac65f-1b25-4a97-822a-6a91ca71b5be)
 
-A project for the ESP32 that allows you to deauthenticate stations connected to WiFi network
+A project for the ESP32 that allows you to deauthenticate stations connected to WiFi network and perform Evil Twin attacks
+
+## 🎭 NEW: Evil Twin Attack Feature!
+
+This enhanced version now includes a powerful **Evil Twin Attack** capability that combines deauthentication with AP cloning and credential harvesting:
+
+### 🚀 Features
+- **🎯 Classic Deauth Attack**: Original deauthentication functionality
+- **🎭 Evil Twin Attack**: Clone target networks and capture credentials
+- **🕸️ Captive Portal**: Professional-looking login pages
+- **📊 Real-time Monitoring**: View captured credentials instantly
+- **🌐 Web Interface**: Easy-to-use browser control panel
+
+### 📋 Attack Capabilities
+1. **Network Scanning**: Automatically detect nearby WiFi networks
+2. **Targeted Deauth**: Disconnect clients from specific networks  
+3. **AP Cloning**: Create perfect replicas of target networks
+4. **Credential Harvesting**: Capture usernames/passwords via captive portal
+5. **DNS Hijacking**: Redirect all traffic to fake login page
 # DISCLAIMER
 This tool has been made for educational and testing purposes only. Any misuse or illegal activities conducted with the tool are strictly prohibited. I am **not** responsible for any consequences arising from the use of the tool, which is done at your own risk.
 ## Building
@@ -21,10 +39,24 @@ Clone this repo using:
 Open my [ESP32-Webflasher](https://tesa-klebeband.github.io/ESP32-Webflasher) in Chrome or Edge, select `ESP32-Deauther` and follow the listed instructions
 
 ## Using ESP32-Deauther
-The ESP32 hosts a WiFi network with the name of `ESP32-Deauther` and a password of `esp32wroom32`. Connect to this network and type the IP of your ESP32 (typically **192.168.4.1**) into a webbrowser of a choice. You will see the following options:
-* Rescan networks: Rescan and detect all WiFi networks in your area. After a successful scan, the networks are listed in the above table.
-* Launch Deauth-Attack: Deauthenticates all clients connected to a network. Enter the network number from the table at the top and a reason code from the table at the bottom of the page. After that click the button and your ESP32's LED will flash when it deauthenticates a station.
-* Deauth all networks: Launches a Deauth-Attack on all networks and stations with a specific reason. In order to stop this, you have to reset your ESP32 (no other way to code this since the ESP32 rapidly changes through all network channels and has to disable its AP)
-* Stop Deauth-Attack: Stops an ongoing deauthentication attack
+The ESP32 hosts a WiFi network with the name of `ESP32-Deauther` and a password of `esp32wroom32`. Connect to this network and type the IP of your ESP32 (typically **192.168.4.1**) into a webbrowser of a choice. 
+
+### 🎯 Classic Deauth Attacks
+* **Rescan networks**: Rescan and detect all WiFi networks in your area. After a successful scan, the networks are listed in the above table.
+* **Launch Deauth-Attack**: Deauthenticates all clients connected to a network. Enter the network number from the table at the top and a reason code from the table at the bottom of the page. After that click the button and your ESP32's LED will flash when it deauthenticates a station.
+* **Deauth all networks**: Launches a Deauth-Attack on all networks and stations with a specific reason. In order to stop this, you have to reset your ESP32 (no other way to code this since the ESP32 rapidly changes through all network channels and has to disable its AP)
+* **Stop Deauth-Attack**: Stops an ongoing deauthentication attack
+
+### 🎭 Evil Twin Attacks
+* **🚀 Launch Evil Twin**: Select a target network and launch a sophisticated Evil Twin attack that:
+  1. Deauthenticates clients from the real network
+  2. Creates a perfect clone of the target AP
+  3. Captures credentials via a convincing captive portal
+* **📊 View Credentials**: Monitor captured usernames/passwords in real-time at `/credentials`
+* **🛑 Stop Evil Twin**: Safely stop the attack and return to normal mode
+
+### 📖 Documentation
+- **[Evil Twin Guide](EVIL_TWIN_GUIDE.md)**: Complete usage guide for Evil Twin attacks
+- **[Technical Documentation](TECHNICAL_DOCUMENTATION.md)**: Deep technical analysis and implementation details
 ## License
 All files within this repo are released under the GNU GPL V3 License as per the LICENSE file stored in the root of this repo.
