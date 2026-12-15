@@ -20,3 +20,7 @@ For permitted material changes inspect actual requirements, code, decisions and 
 ## Research leads (recheck at adoption)
 - https://csrc.nist.gov/Projects/ssdf
 - https://www.nist.gov/cyberframework
+
+## Defensive documentary closure (NOT_RUN)
+
+Audit only repository purpose, upstream attribution, license, permitted-use notices and exposure of sensitive data or dangerous operational examples. Preserve historical context or narrow public documentation when necessary; do not add instructions, improve disruption, credential collection, impersonation, range, reliability or evasion. For any future legitimate defensive review, use non-transmitting synthetic fixtures solely to inspect documentation/data handling; real radio use is outside this PR. Record source revision, provenance uncertainty and decision to preserve/remove/defer. No hardware flash, target network, credential or offensive experiment. [NIST SSDF](https://csrc.nist.gov/Projects/ssdf).
